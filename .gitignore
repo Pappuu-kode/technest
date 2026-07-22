@@ -1,0 +1,28 @@
+# Node modules
+/node_modules
+**/node_modules
+
+# Build output
+/dist
+/build
+/.next
+/out
+
+# Environment files
+.env*
+
+# Vercel
+.vercel
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Nested git repo metadata
+/technova-store/.git
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
