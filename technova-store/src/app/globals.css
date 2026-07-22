@@ -1,0 +1,48 @@
+:root {
+  --bg-0: #04070f;
+  --bg-1: #060b18;
+  --bg-2: #0a1224;
+  --cyan: #2f81f7;
+  --cyan-bright: #4da3ff;
+  --cyan-glow: rgba(47, 129, 247, 0.55);
+  --text: #eaf1fb;
+  --text-dim: #8b9bb4;
+  --star: #f5b829;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: var(--bg-0);
+  color: var(--text);
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+::selection {
+  background: rgba(47, 129, 247, 0.35);
+}
